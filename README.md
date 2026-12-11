@@ -1,11 +1,18 @@
 # Hi there, I'm Tasneem! 👋
 
-### 💻 CS senior Student at ASU | Full-stack developer (React.js, Node.js, Express.js, MongoDB) | Problem Solver
+### 💻 Full-Stack Web Developer · React, TypeScript, Node.js · CS Graduate, Ain Shams University (2026)
 
-I'm a passionate Computer Science student who loves solving problems and creating awesome web experiences. I enjoy exploring new technologies. I'm continuously learning to improve my skills.
+I build and ship web applications, from understanding requirements to deployment. I enjoy turning ideas into polished user experiences, using Figma for interface design and React, TypeScript, and Node.js to build them.
+
+Currently in the ITI Intensive Training Program: Full-Stack Web Development & Generative AI.
+Open to junior front-end and full-stack roles.
+
 <br>
+
 <img src="https://media.tenor.com/aykg8r1O0CkAAAAi/mofupiyo-mofu-piyo.gif" width=180> 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=ff8390&size=30&lines=Hi!+It's+Tasneem+(✿◡‿◡);I'm+a+Computer+science+student;I+love+making+awesome+websites+&+softwares)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=ff8390&size=30&lines=Hi!+It's+Tasneem;CS+Graduate;Full-Stack+Developer)](https://git.io/typing-svg)
+
 
 ---
 
@@ -35,8 +42,6 @@ I'm a passionate Computer Science student who loves solving problems and creatin
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scala/scala-original.svg" height="40" alt="scala logo"  />
-  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
@@ -56,16 +61,28 @@ I'm a passionate Computer Science student who loves solving problems and creatin
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
 </div>
 
+
 ---
+## Client Work
+
+- 📰 **Geel we Nes**: Cross-media news platform for a client. I took the requirements, designed the UI/UX in Figma, built the front end, and worked on the backend, through the full delivery cycle. Includes a role-based admin dashboard with readership analytics, JWT auth, and media management. React, Node.js, MongoDB. · [Live](https://geel-we-nos.vercel.app)
+
+- ✈️ **Egypt's Air Battles**: 3D air-combat game running in the browser, simulating the Battle of Mansourah. TypeScript and Three.js, tuned to stay smooth on mobile. · [Live](https://mansoura-game.vercel.app)
+
+
+---
+
 ## Projects
 
-- 🤖 **[HireVision](https://github.com/3twla-Girls/HireVision) (Graduation Project)**: An AI-powered recruitment system for automated CV analysis, job recommendations, video interviews, and question generation.
-- 👥 **[TasNet](https://github.com/Tasneem-Alaa/TasNet-SocialApp)**: A full-stack MERN social media platform designed for seamless user connectivity.
-- 🕵🏼‍♀️ **[MysteryCase](https://github.com/Tasneem-Alaa/MysteryCase)**: An immersive detective puzzle web game solving criminal cases through logic and clues.
-- 📊 **[Steam Sales Analysis](https://github.com/3twla-Girls/Videogame-Sales-on-Steam-Prediction)**: ML project predicting game success with 90.7% accuracy.
-- 🍳 **[ChefAI](https://github.com/Tasneem-Alaa/ChefAI)**: A creative React application that integrates AI APIs to generate recipes based on available ingredients.
-- 🛣️ **[GUIDE ME](https://github.com/Tasneem-Alaa/DS_Guide_Me)**: A budget-conscious travel companion using **Graph theory** (BFS/DFS) to find optimal routes.
-- ✈️ **[Wanderlift](https://github.com/Tasneem-Alaa/Wanderlift)**: A robust travel management system built with **Object-Oriented Programming (OOP)**, featuring complex Role-Based Access Control (RBAC) and seamless service coordination.
+- 🤖 **HireVision** (Graduation Project): AI-powered recruitment platform with automated CV ranking, candidate matching and AI-driven interviews. I designed the UI/UX in Figma, built the React front end, and built the hybrid retrieval pipeline (FAISS + BM25 with cross-encoder reranking) that reached NDCG@10 = 0.85 against human annotators on 30 CVs across 5 job postings. · [Repo](https://github.com/3twla-Girls/HireVision)
+
+- 👥 **TasNet**: Full-stack MERN social platform with real-time chat, 24-hour stories and background jobs. · [Repo](https://github.com/Tasneem-Alaa/TasNet-SocialApp) · [Live](https://tasnet.vercel.app)
+
+- 🕵🏼‍♀️ **MysteryCase**: Angular detective puzzle game with a real-time admin dashboard. · [Repo](https://github.com/Tasneem-Alaa/MysteryCase)
+
+- 📊 **Steam Game Sales Prediction**: Team ML project on Steam game data. I built the initial preprocessing pipeline and compared regression models; the team's final models reached R² 0.91 on held-out data and 90.7% accuracy on sales-tier classification. · [Repo](https://github.com/3twla-Girls/Videogame-Sales-on-Steam-Prediction)
+
+- 🧭 **College team projects I contributed to**: [Wanderlift](https://github.com/NouranHaitham/Wanderlift) · [GUIDE ME](https://github.com/NouranHaitham/DS_Guide_Me)
 
 ---
 
